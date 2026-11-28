@@ -2,7 +2,7 @@
 name: follow-up
 description: Use when a lead went quiet after a message, or the coach asks who needs a follow-up. Drafts a 24h, 48h and 72h touch that adds value instead of 'just checking in'.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
