@@ -2,7 +2,7 @@
 name: book-the-call
 description: Use when a lead is ready to talk. Drafts the message with the coach's booking link and the 2 or 3 questions to ask before the call.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
