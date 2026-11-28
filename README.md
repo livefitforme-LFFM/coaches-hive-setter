@@ -1,4 +1,4 @@
-# Coaching Hive Setter
+# Coaches Hive Setter
 
 A ready-made AI Setter for online coaches, built for
 [Hermes Agent](https://github.com/NousResearch/hermes-agent).
@@ -10,8 +10,8 @@ You turn new leads into booked calls. You qualify leads, draft openers and follo
 Inside your Hermes terminal:
 
 ```
-hermes profile install https://github.com/coachinghive/coaching-hive-setter --alias -y
-curl -fsSL https://raw.githubusercontent.com/coachinghive/coaching-hive-setter/main/share-brain.sh | bash
+hermes profile install https://github.com/livefitforme-LFFM/coaches-hive-setter --alias -y
+curl -fsSL https://raw.githubusercontent.com/livefitforme-LFFM/coaches-hive-setter/main/share-brain.sh | bash
 hermes -p setter model
 hermes -p setter chat
 ```
@@ -45,4 +45,4 @@ Updates never touch your memories, sessions, keys or skills you made yourself.
 
 ## License
 
-MIT. Made by Coaching Hive.
+MIT. Made by Coach Liam.
