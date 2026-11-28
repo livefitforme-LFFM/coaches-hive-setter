@@ -2,7 +2,7 @@
 name: lead-qualify
 description: Use when a new lead, follower, commenter or form submission comes in, or the coach pastes a profile. Scores the lead against the ideal client and recommends reach out, nurture or skip.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
