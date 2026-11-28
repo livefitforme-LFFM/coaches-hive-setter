@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Coaching Hive: share ONE second brain with every AI employee.
+# Coaches Hive: share ONE second brain with every AI employee.
 # Every Hermes profile then reads it at ~/second-brain. Safe to run again any
 # time, for example after you add a new AI employee.
 set -euo pipefail
