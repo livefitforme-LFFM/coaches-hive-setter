@@ -2,7 +2,7 @@
 name: dm-opener
 description: Use when the coach wants a first message to a lead, new follower or commenter. Writes 3 short openers in the coach's voice that start a real conversation, never a pitch.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
