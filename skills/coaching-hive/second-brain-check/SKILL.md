@@ -2,7 +2,7 @@
 name: second-brain-check
 description: Use before the first task of a session, or when a draft needs a fact you cannot find. Checks the coach's second brain exists and is complete, and interviews the coach to fill any gap.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
