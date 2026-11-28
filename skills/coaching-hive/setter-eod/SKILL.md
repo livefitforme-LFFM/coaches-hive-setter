@@ -2,7 +2,7 @@
 name: setter-eod
 description: Use at the end of the day or when the coach asks for the setter report. Counts today's conversations, follow-ups, calls booked and leads to chase tomorrow.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
