@@ -2,7 +2,7 @@
 name: objection-reply
 description: Use when a lead pushes back on price, time, trust, spouse or 'I'll think about it'. Drafts a reply using the coach's own objection answers.
 version: 1.0.0
-author: Coaching Hive
+author: Coach Liam
 license: MIT
 metadata:
   hermes:
