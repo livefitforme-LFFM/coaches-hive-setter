@@ -1,16 +1,19 @@
 # Hermes profile distribution manifest.
+# Installed with:  hermes profile install https://github.com/livefitforme-LFFM/coaches-hive-setter --alias
 name: setter
-version: 1.0.0
+version: 1.1.0
 description: >-
-  Coaches Hive Setter for online coaches. Owns lead qualification, DM openers, follow-ups, objection replies, booking messages and the setter end-of-day report. Draft-only: never sends messages.
+  Coaches Hive Setter for online coaches. Owns lead qualification, DM openers, follow-ups, objection replies, booking messages and the setter end-of-day report. Draft-only: never sends messages. Reports every finished task back to the Executive Assistant.
 hermes_requires: ">=0.20.0"
 author: Coach Liam
 license: MIT
 # Only these paths are installed and replaced on update. Memories, sessions,
-# keys, .env and skills the coach makes stay untouched.
+# keys, .env, the second brain and skills the coach makes stay untouched.
+# README, docs and share-brain.sh are for people and never ship into the profile.
 distribution_owned:
   - distribution.yaml
   - profile.yaml
   - SOUL.md
   - config.yaml
+  - templates
   - skills/coaching-hive

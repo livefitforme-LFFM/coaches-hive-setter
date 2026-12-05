@@ -2,7 +2,12 @@
 # Coaches Hive: share ONE second brain with every AI employee.
 # Every Hermes profile then reads it at ~/second-brain. Safe to run again any
 # time, for example after you add a new AI employee.
+#
+#   bash share-brain.sh                  # find the Module 3 vault automatically
+#   bash share-brain.sh /path/to/vault   # use this vault (Obsidian / LLM Wiki folder)
 set -euo pipefail
+
+VAULT_ARG="${1:-${SECOND_BRAIN:-}}"
 
 # Find the main Hermes folder (on Hostinger Docker it is usually /opt/data).
 ROOT="${HERMES_ROOT:-${HERMES_HOME:-}}"
@@ -13,8 +18,20 @@ fi
 case "$ROOT" in */profiles/*) ROOT="${ROOT%%/profiles/*}";; esac
 BRAIN="$ROOT/second-brain"
 
-# 1. Move an existing second brain (from Module 3) to the shared spot.
-if [ ! -d "$BRAIN" ]; then
+# 0. A vault path was given: that folder IS the second brain. Link it to the
+#    shared spot instead of moving it, so Obsidian and Claude Code keep working.
+if [ -n "$VAULT_ARG" ]; then
+  VAULT="$(cd "$VAULT_ARG" 2>/dev/null && pwd)" || { echo "not a folder: $VAULT_ARG" >&2; exit 1; }
+  if [ -e "$BRAIN" ] && [ ! -L "$BRAIN" ]; then
+    cp -rn "$BRAIN"/. "$VAULT"/ 2>/dev/null || true
+    mv "$BRAIN" "$BRAIN.old.$(date +%s)"
+  fi
+  ln -sfn "$VAULT" "$BRAIN"
+  echo "vault   $VAULT -> $BRAIN"
+fi
+
+# 1. Otherwise move an existing second brain (from Module 3) to the shared spot.
+if [ ! -e "$BRAIN" ]; then
   best=""; bestn=-1
   for c in "$ROOT/home/second-brain" "$HOME/second-brain" /root/second-brain \
            $(find "$ROOT" -maxdepth 4 -type d -name second-brain ! -path "*/profiles/*" 2>/dev/null); do
@@ -52,3 +69,4 @@ fi
 
 echo
 echo "Second brain shared: $BRAIN ($(find "$BRAIN" -type f | wc -l | tr -d ' ') files)"
+echo "Next: open the new employee's chat and say: Run second-brain-check."

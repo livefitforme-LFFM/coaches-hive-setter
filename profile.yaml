@@ -1,4 +1,8 @@
+# Profile metadata. `description` is the routing field the Hermes Kanban
+# orchestrator reads when the Executive Assistant decides who gets a task.
+# Keep it accurate: it is the Executive Assistant's built-in view of what this
+# employee owns.
 description: >-
-  Owns lead qualification, DM openers, follow-ups, objection replies, booking messages and the setter end-of-day report. Draft-only: never sends messages.
+  Owns lead qualification, DM openers, follow-ups, objection replies, booking messages and the setter end-of-day report. Draft-only: never sends messages. Reports every finished task back to the Executive Assistant.
 description_auto: false
 display_name: Setter
