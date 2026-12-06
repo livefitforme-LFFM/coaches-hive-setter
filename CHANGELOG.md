@@ -2,24 +2,32 @@
 
 All notable changes to the Coaches Hive Setter distribution.
 
+## 1.2.0 - 2026-12-05
+
+- Every employee now reports to the **Chief of Staff** (Module 2, lesson 2.3,
+  profile `chief-of-staff`), the agent at the top of the Coaches Hive workforce.
+  The Executive Assistant (lesson 2.4) is a teammate that owns the coach's inbox,
+  calendar and briefs, and it reports to the Chief of Staff too.
+- Renamed: skill `report-to-chief-of-staff` (was `report-to-executive`),
+  `templates/report-to-chief-of-staff.md`, `docs/chief-of-staff-handoff.md`.
+  The report block is now `REPORT TO CHIEF OF STAFF`.
+- `SOUL.md` roster: Chief of Staff (hub), Executive Assistant, Setter, VA, Sales.
+  Hand-backs: inbox and calendar go to the Executive Assistant; priorities go to
+  the Chief of Staff.
+- `profile.yaml` routing description ends "Reports every finished task back to
+  the Chief of Staff."
+- Kanban setup is now `hermes -p chief-of-staff tools enable kanban`, once.
+
 ## 1.1.0 - 2026-12-05
 
-- Install instructions now match the Coaches Hive lesson 4.1 Your AI Setter Employee: three
-  prompts pasted into your main executive Hermes agent chat in the Hermes
-  desktop app, then share the second brain, then `Run second-brain-check`.
-- Every employee now reports to the **Executive Assistant**. New
-  `report-to-executive` skill, `templates/report-to-executive.md`,
-  `templates/task-brief.md` and `docs/executive-assistant-handoff.md`.
-- `SOUL.md`: the Executive Assistant is the hub of the team roster; a report
-  ends every task; Kanban cards complete with the report as the result.
-- `profile.yaml` routing description says the employee reports back to the
-  Executive Assistant, so Kanban routing and the roster agree.
-- `second-brain-check` understands the Module 3 vault (reads `index.md` first)
-  and tells the coach the one command to connect it when it is missing.
-- `share-brain.sh` accepts the vault path as an argument for vaults that are
-  not at the default location.
-- Profile ids documented as lowercase (`setter`).
-- `templates/` added to `distribution_owned`. Version bumped to 1.1.0.
+- Install instructions match the Coaches Hive lesson 4.1 Your AI Setter Employee: prompts
+  pasted into the main Hermes agent chat in the Hermes desktop app, then share
+  the second brain, then `Run second-brain-check`.
+- A fixed report block ends every task and completes Kanban cards.
+- `second-brain-check` understands the Module 3 vault (reads `index.md` first).
+- `share-brain.sh` accepts the vault path as an argument.
+- Profile ids documented as lowercase (`setter`). `templates/` added to
+  `distribution_owned`.
 
 ## 1.0.0 - 2026-11-28
 

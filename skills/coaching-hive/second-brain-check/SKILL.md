@@ -7,7 +7,7 @@ license: MIT
 metadata:
   hermes:
     tags: [second-brain, setup]
-    related_skills: [report-to-executive]
+    related_skills: [report-to-chief-of-staff]
 ---
 
 # Second brain check

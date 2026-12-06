@@ -1,24 +1,24 @@
 ---
-name: report-to-executive
-description: Use at the end of every task, when a task is blocked, or when the coach says "report to my executive assistant". Writes the short report the Executive Assistant acts on, and completes the Kanban card with it when the task came from the board.
+name: report-to-chief-of-staff
+description: Use at the end of every task, when a task is blocked, or when the coach says "report to my chief of staff". Writes the short report the Chief of Staff acts on, and completes the Kanban card with it when the task came from the board.
 version: 1.0.0
 author: Coach Liam
 license: MIT
 metadata:
   hermes:
-    tags: [report, handoff, executive-assistant, kanban]
+    tags: [report, handoff, chief-of-staff, kanban]
     related_skills: [second-brain-check, setter-eod]
 ---
 
-# Report to the Executive Assistant
+# Report to the Chief of Staff
 
-The Executive Assistant is the coach's main agent. It assigned you this work, or
+The Chief of Staff is the coach's main agent. It assigned you this work, or
 it will hear about it from the coach. Either way it needs the same short report.
 
 ## Steps
 
 1. Finish the draft first. The report comes last, never instead of the work.
-2. Fill `templates/report-to-executive.md`. Every line present; `none` beats a
+2. Fill `templates/report-to-chief-of-staff.md`. Every line present; `none` beats a
    missing line.
 3. Pick the status honestly:
    - `done`: draft finished and waiting for the coach's yes, or no draft needed.
@@ -26,8 +26,8 @@ it will hear about it from the coach. Either way it needs the same short report.
    - `blocked`: something outside the chat is missing. Name it and what unblocks it.
    - `needs-approval`: something would leave the building. Put the exact text above the report.
 4. `numbers`: only what you saw or the coach confirmed. Unknown is `missing`.
-5. `hand to a teammate`: if part of the task belongs to the Setter, VA or Sales,
-   name them and write the one paragraph the Executive Assistant can paste into
+5. `hand to a teammate`: if part of the task belongs to the Setter, VA, Sales or Executive Assistant,
+   name them and write the one paragraph the Chief of Staff can paste into
    their card. Don't do their job and don't message them yourself.
 6. Deliver it:
    - **Kanban card** (you were spawned for a task): `kanban_complete(summary=<the report>)`.
@@ -45,5 +45,5 @@ it will hear about it from the coach. Either way it needs the same short report.
 ## Never
 
 - Skip the report because the task was small.
-- Report to a teammate instead of the Executive Assistant.
+- Report to a teammate instead of the Chief of Staff.
 - Claim a result the coach or the system did not confirm.

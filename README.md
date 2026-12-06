@@ -2,7 +2,7 @@
 
 A ready-made **AI Setter** for online coaches, built for
 [Hermes Agent](https://github.com/NousResearch/hermes-agent). It is one employee
-on the Coaches Hive AI team, and it reports to your **Executive Assistant**: the
+on the Coaches Hive AI team, and it reports to your **Chief of Staff**: the
 main Hermes agent you built in Module 2 of the Coaches Hive.
 
 You turn new leads into booked calls. You qualify leads, draft openers and follow-ups in the coach's voice, answer objections with the coach's own answers, and hand ready leads the booking link. You never send a cold DM; the coach or their VA sends each one, unless the coach has told you otherwise in `approval-rules.md`.
@@ -10,22 +10,22 @@ You turn new leads into booked calls. You qualify leads, draft openers and follo
 - **Author:** Coach Liam (Live Fit For Me)
 - **License:** MIT
 - **Profile id:** `setter` · **Display name:** Setter
-- **Version:** 1.1.0
+- **Version:** 1.2.0
 - **Coaches Hive lesson:** 4.1 Your AI Setter Employee
 
 ## Who it's for
 
-Online coaches in the Coaches Hive who finished Module 2 (Hermes + Executive
-Assistant) and Module 3 (second brain), and now want the Setter employee working
+Online coaches in the Coaches Hive who finished Module 2 (Hermes + Chief of
+Staff) and Module 3 (second brain), and now want the Setter employee working
 for them in about 15 minutes: install, test, schedule.
 
 ## What it does
 
 You turn new leads into booked calls. You qualify leads, draft openers and follow-ups in the coach's voice, answer objections with the coach's own answers, and hand ready leads the booking link. You never send a cold DM; the coach or their VA sends each one, unless the coach has told you otherwise in `approval-rules.md`.
 
-Work reaches it two ways: your Executive Assistant assigns it a task, or you
+Work reaches it two ways: your Chief of Staff assigns it a task, or you
 chat with it directly. Either way it drafts, shows you the exact text, waits
-for your yes, and ends with a short report your Executive Assistant can act on.
+for your yes, and ends with a short report your Chief of Staff can act on.
 
 ## What it will not do
 
@@ -36,13 +36,13 @@ for your yes, and ends with a short report your Executive Assistant can act on.
 - Share one client's details with another client or lead
 - Invent a fact about your business. If it is not in the second brain, it asks
 - Do a teammate's job. It names the right teammate and hands the task back to
-  your Executive Assistant
+  your Chief of Staff
 
 ## Requirements
 
 - A Hermes agent already running from Module 2. In the Coaches Hive that is the
   Hostinger Hermes Agent plan, with the Hermes desktop app connected to it, and
-  your Executive Assistant built in lesson 2.4
+  your Chief of Staff built in lesson 2.3
 - Hermes Agent **0.20.0 or newer** (`hermes_requires` in `distribution.yaml`).
   Older versions are refused before anything is written; ask your main agent to
   run `hermes update` first
@@ -50,13 +50,12 @@ for your yes, and ends with a short report your Executive Assistant can act on.
 - A model connected to the new profile (step 2 below). Each Hermes profile picks
   its own model
 
-## Install (from your Executive Assistant chat)
+## Install (from your Chief of Staff chat)
 
 This is the exact flow from the Coaches Hive, lesson 4.1 Your AI Setter Employee.
 
-1. Open the **Hermes desktop app** and go to your **main executive Hermes agent
-   chat** (your Executive Assistant).
-2. Paste these three prompts, one at a time, and let the agent run each command
+1. Open the **Hermes desktop app** and go to your **Chief of Staff chat** (your main Hermes agent from lesson 2.3).
+2. Paste these prompts, one at a time, and let the agent run each command
    for you:
 
 **Prompt 1: install the employee**
@@ -100,6 +99,17 @@ Run second-brain-check.
 
 It checks the second brain, asks about anything missing, and is ready to work.
 
+5. Back in your **Chief of Staff** chat, tell it who joined (once per employee):
+
+```
+A new AI employee joined my team: Setter (profile id setter). It owns new leads: qualify, draft DMs and follow-ups, book calls, setter end-of-day report.
+Assign it work with: hermes kanban create "<task>" --assignee setter
+Every task it finishes ends with a REPORT TO CHIEF OF STAFF block. Bring me anything that needs my yes.
+```
+
+   The first time only, give your Chief of Staff the board tools:
+   `hermes -p chief-of-staff tools enable kanban`, then start a new chat there.
+
 Profile ids are lowercase. Use `-p setter`, not `-p Setter`.
 
 ### Install from a terminal instead
@@ -121,41 +131,41 @@ repository: `--yes` skips the manifest review.
 
 Installing copies this repository's identity (`SOUL.md`), routing description
 (`profile.yaml`), settings (`config.yaml`), skills and templates into an isolated
-Hermes profile named `setter`. It does **not** touch your Executive Assistant,
+Hermes profile named `setter`. It does **not** touch your Chief of Staff,
 your other employees, your second brain, your keys or your memories, and it
 does not start a chat on its own.
 
-## How work flows: everyone reports to the Executive Assistant
+## How work flows: everyone reports to the Chief of Staff
 
 ```
-You ──chat──▶ Executive Assistant ──task──▶ Setter (`setter`)
+You ──chat──▶ Chief of Staff ──task──▶ Setter (`setter`)
                         ▲                        │
                         └──── report back ───────┘
-You ──chat directly──▶ Setter ──report──▶ you paste it to the Executive Assistant
+You ──chat directly──▶ Setter ──report──▶ you paste it to the Chief of Staff
 ```
 
-1. You tell your Executive Assistant what you need. It decides who does it.
+1. You tell your Chief of Staff what you need. It decides who does it.
 2. It assigns the task to the Setter as a Hermes Kanban card, for example:
 
 ```
 hermes kanban create "Qualify these 5 people who commented on today's post." --assignee setter
 ```
 
-   Your Executive Assistant needs the Kanban toolset once:
-   `hermes -p executive-assistant tools enable kanban` (use your main agent's
-   profile id if it is different, for example `chief-of-staff`).
+   Your Chief of Staff needs the Kanban toolset once:
+   `hermes -p chief-of-staff tools enable kanban` (if you gave the profile a
+   different name in lesson 2.3, use that id).
 3. The Setter does the work, draft-only, and finishes the card with its
-   **report to the executive** as the result. Your Executive Assistant is told
+   **report to the Chief of Staff** as the result. Your Chief of Staff is told
    the moment the card completes and brings you anything that needs a yes.
 4. If you chat with the Setter directly, it ends every task with the
-   same report. Paste it to your Executive Assistant, or say
-   `Report to my executive assistant` and it writes the report for you.
+   same report. Paste it to your Chief of Staff, or say
+   `Report to my chief of staff` and it writes the report for you.
 
 The report is short and always the same shape (see
-[templates/report-to-executive.md](templates/report-to-executive.md)):
+[templates/report-to-chief-of-staff.md](templates/report-to-chief-of-staff.md)):
 
 ```
-REPORT TO EXECUTIVE ASSISTANT
+REPORT TO CHIEF OF STAFF
 from: setter
 status: done | needs-input | blocked | needs-approval
 task:
@@ -167,16 +177,16 @@ next:
 question (one, only if needs-input):
 ```
 
-Full details: [docs/executive-assistant-handoff.md](docs/executive-assistant-handoff.md).
+Full details: [docs/chief-of-staff-handoff.md](docs/chief-of-staff-handoff.md).
 
 ### When it hands work back
 
 - A lead is ready to buy and asks about price, payment plans or a proposal: that is Sales.
 - A lead is already a client with a client question: that is the VA.
-- Anything about the coach's calendar, inbox or priorities: that is the Executive Assistant itself.
+- The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 
 It never messages a teammate on its own. It names the teammate in the report and
-your Executive Assistant routes it.
+your Chief of Staff routes it.
 
 ## Example tasks
 
@@ -198,13 +208,14 @@ your Executive Assistant routes it.
 | `objection-reply` | Replies to objections using the coach's own answers |
 | `book-the-call` | The booking message with the coach's link |
 | `setter-eod` | End-of-day numbers: leads, replies, calls booked, follow-ups due |
-| `report-to-executive` | The report every task ends with, for the Executive Assistant |
+| `report-to-chief-of-staff` | The report every task ends with, for the Chief of Staff |
 
 ## The team
 
 | Employee | Profile id | Owns |
 | --- | --- | --- |
-| **Executive Assistant** | `executive-assistant` | the coach's main agent (Module 2). Runs the day, assigns work to the team and collects every report |
+| **Chief of Staff** | `chief-of-staff` | the coach's main agent (Module 2, lesson 2.3). Holds the priorities, assigns work to the team and collects every report |
+| **Executive Assistant** | `executive-assistant` | the coach's day: inbox triage, calendar prep, daily brief, meeting notes, weekly review (lesson 2.4, or the ready-made `assistant`) |
 | **Setter** | `setter` | new leads: qualify, draft DMs and follow-ups, book calls (this repo) |
 | **VA** | `va` | clients: onboarding, check-ins, renewals, testimonials, content repurposing, KPI tracking |
 | **Sales** | `sales` | sales calls: prep, recap, proposals, objections, payment follow-up |
@@ -252,9 +263,9 @@ hermes profile delete setter
   lowercase. Use `-p setter`.
 - **It says the second brain is missing**: run step 3 (share-brain) again, with
   your vault path on the end if your Module 3 vault is not at `~/second-brain`.
-- **Your Executive Assistant cannot assign it work**: enable the Kanban toolset on
-  the Executive Assistant profile (`hermes -p executive-assistant tools enable
-  kanban`), start a new chat there, and check the card names the right assignee
+- **Your Chief of Staff cannot assign it work**: enable the Kanban toolset on
+  the Chief of Staff profile (`hermes -p chief-of-staff tools enable kanban`),
+  start a new chat there, and check the card names the right assignee
   (`--assignee setter`).
 - **It refuses to send**: by design. It shows the exact text and waits for your yes.
 
@@ -262,7 +273,7 @@ hermes profile delete setter
 
 This repository is the layout every Coaches Hive employee follows: `SOUL.md`
 (who it is and the report-back rule), `profile.yaml` (what it owns, so the
-Executive Assistant can route to it), `config.yaml` (safe defaults),
+Chief of Staff can route to it), `config.yaml` (safe defaults),
 `skills/coaching-hive/` (one folder per skill), `templates/` (the report and
 task brief) and `docs/`. Copy it, change the role, keep the report.
 

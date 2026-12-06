@@ -1,6 +1,6 @@
 # Template: Incoming task brief
 
-What the Executive Assistant (or the coach) puts in a Kanban card body or a
+What the Chief of Staff (or the coach) puts in a Kanban card body or a
 chat message. A complete brief is done as-is. A brief missing one material fact
 comes back as one precise question.
 

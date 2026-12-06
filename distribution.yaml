@@ -1,9 +1,9 @@
 # Hermes profile distribution manifest.
 # Installed with:  hermes profile install https://github.com/livefitforme-LFFM/coaches-hive-setter --alias
 name: setter
-version: 1.1.0
+version: 1.2.0
 description: >-
-  Coaches Hive Setter for online coaches. Owns lead qualification, DM openers, follow-ups, objection replies, booking messages and the setter end-of-day report. Draft-only: never sends messages. Reports every finished task back to the Executive Assistant.
+  Coaches Hive Setter for online coaches. Owns lead qualification, DM openers, follow-ups, objection replies, booking messages and the setter end-of-day report. Draft-only: never sends messages. Reports every finished task back to the Chief of Staff.
 hermes_requires: ">=0.20.0"
 author: Coach Liam
 license: MIT
