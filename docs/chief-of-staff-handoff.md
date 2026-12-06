@@ -12,7 +12,7 @@ directly. This page is the contract between the two.
 | Employee | Profile id | Owns | Setter hands back when |
 | --- | --- | --- | --- |
 | **Chief of Staff** | `chief-of-staff` | Priorities, assignment, results, the coach's goals | Always: it is the hub |
-| **Executive Assistant** | `executive-assistant` (ready-made: `assistant`) | The coach's inbox, calendar, briefs, meeting prep | The task is about the coach's inbox, calendar or meeting prep |
+| **Executive Assistant** | `executive-assistant` | The coach's inbox, calendar, briefs, meeting prep | The task is about the coach's inbox, calendar or meeting prep |
 | **Setter** | `setter` | New leads: qualify, openers, follow-ups, booking | - |
 | **VA** | `va` | Clients: onboarding, check-ins, renewals, testimonials, content, KPIs | An existing client needs looking after |
 | **Sales** | `sales` | Sales calls: prep, recap, proposals, objections, payment | A lead is ready to talk price or buy |

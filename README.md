@@ -215,7 +215,7 @@ your Chief of Staff routes it.
 | Employee | Profile id | Owns |
 | --- | --- | --- |
 | **Chief of Staff** | `chief-of-staff` | the coach's main agent (Module 2, lesson 2.3). Holds the priorities, assigns work to the team and collects every report |
-| **Executive Assistant** | `executive-assistant` | the coach's day: inbox triage, calendar prep, daily brief, meeting notes, weekly review (lesson 2.4, or the ready-made `assistant`) |
+| **Executive Assistant** | `executive-assistant` | the coach's day: inbox triage, calendar prep, daily brief, meeting notes, weekly review (lesson 2.4) |
 | **Setter** | `setter` | new leads: qualify, draft DMs and follow-ups, book calls (this repo) |
 | **VA** | `va` | clients: onboarding, check-ins, renewals, testimonials, content repurposing, KPI tracking |
 | **Sales** | `sales` | sales calls: prep, recap, proposals, objections, payment follow-up |
@@ -229,7 +229,9 @@ finished draft to use yourself.
 | Setter | https://github.com/livefitforme-LFFM/coaches-hive-setter |
 | VA | https://github.com/livefitforme-LFFM/coaches-hive-va |
 | Sales | https://github.com/livefitforme-LFFM/coaches-hive-sales |
-| Executive Assistant (ready-made) | https://github.com/livefitforme-LFFM/coaches-hive-assistant |
+
+Your Chief of Staff (lesson 2.3) and Executive Assistant (lesson 2.4) are built
+by prompt in Module 2, not installed from a repository.
 
 ## Safety
 

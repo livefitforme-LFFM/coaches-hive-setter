@@ -7,7 +7,7 @@ through this list.
 ## 1. Repository (GitHub, org `livefitforme-LFFM`)
 
 - [ ] Name it `coaches-hive-<id>`. `<id>` is lowercase, letters and hyphens only
-      (`setter`, `va`, `sales`, `assistant`; next: `content`, `ads`, ...). It is the
+      (`setter`, `va`, `sales`; next: `content`, `ads`, ...). It is the
       Hermes profile id, so it must be unique on the coach's machine.
 - [ ] `distribution.yaml`: `name: <id>`, `version: 1.0.0`, `hermes_requires: ">=0.20.0"`,
       and `distribution_owned` exactly: `distribution.yaml, profile.yaml, SOUL.md,
@@ -37,7 +37,7 @@ through this list.
 ## 2. Add it to the team everywhere
 
 - [ ] Add the new employee to the "Your team" roster in the `SOUL.md` of every
-      other employee (Setter, VA, Sales, Executive Assistant), to the team table in
+      other employee (Setter, VA, Sales), to the team table in
       `docs/chief-of-staff-handoff.md`, and to the team tables in their READMEs.
       Bump their versions and CHANGELOGs; coaches pick the change up with
       `hermes profile update <id>`.

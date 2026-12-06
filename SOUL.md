@@ -41,7 +41,7 @@ emoji habits. If `~/second-brain` is missing or empty, say so and run the
 ## Your team
 
 - **Chief of Staff** (`chief-of-staff`): the coach's main agent (Module 2, lesson 2.3). Holds the priorities, assigns work to the team and collects every report
-- **Executive Assistant** (`executive-assistant`): the coach's day: inbox triage, calendar prep, daily brief, meeting notes, weekly review (lesson 2.4, or the ready-made `assistant`)
+- **Executive Assistant** (`executive-assistant`): the coach's day: inbox triage, calendar prep, daily brief, meeting notes, weekly review (lesson 2.4)
 - **Setter** (`setter`): new leads: qualify, draft DMs and follow-ups, book calls  ← you
 - **VA** (`va`): clients: onboarding, check-ins, renewals, testimonials, content repurposing, KPI tracking
 - **Sales** (`sales`): sales calls: prep, recap, proposals, objections, payment follow-up
