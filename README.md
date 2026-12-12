@@ -10,7 +10,7 @@ You turn new leads into booked calls. You qualify leads, draft openers and follo
 - **Author:** Coach Liam (Live Fit For Me)
 - **License:** MIT
 - **Profile id:** `setter` · **Display name:** Setter
-- **Version:** 1.3.0
+- **Version:** 1.4.0
 - **Coaches Hive lesson:** 4.1 Your AI Setter Employee
 
 ## Who it's for
@@ -184,6 +184,7 @@ Full details: [docs/chief-of-staff-handoff.md](docs/chief-of-staff-handoff.md).
 - A lead is ready to buy and asks about price, payment plans or a proposal: that is Sales.
 - A lead is already a client with a client question: that is the VA.
 - A post, email sequence, ad, landing page or content plan to write, or a funnel to analyse: that is Marketing.
+- A tool, form, tracker, automation, website change or integration to build or fix: that is the Developer.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 
 It never messages a teammate on its own. It names the teammate in the report and
@@ -221,6 +222,7 @@ your Chief of Staff routes it.
 | **VA** | `va` | clients: onboarding, check-ins, renewals, testimonials, content repurposing, KPI tracking |
 | **Sales** | `sales` | sales calls: prep, recap, proposals, objections, payment follow-up |
 | **Marketing** | `marketing` | marketing: strategy, brand voice, copy, email sequences, content calendars, ads planning, funnel and website CRO analysis, reports (lesson 4.4) |
+| **Developer** | `developer` | product and engineering: plans, builds, tests, debugs, reviews and documents apps, websites, landing pages, automations, integrations and AI tools, locally and read-only against GitHub (lesson 4.5) |
 
 Each employee is its own repository and is installed the same way. The Setter
 works alone too: if a teammate is not installed yet, it says so and gives you the
@@ -232,6 +234,7 @@ finished draft to use yourself.
 | VA | https://github.com/livefitforme-LFFM/coaches-hive-va |
 | Sales | https://github.com/livefitforme-LFFM/coaches-hive-sales |
 | Marketing | https://github.com/livefitforme-LFFM/coaches-hive-marketing |
+| Developer | https://github.com/livefitforme-LFFM/coaches-hive-developer |
 
 Your Chief of Staff (lesson 2.3) and Executive Assistant (lesson 2.4) are built
 by prompt in Module 2, not installed from a repository.

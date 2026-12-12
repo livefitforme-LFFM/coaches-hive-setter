@@ -2,6 +2,15 @@
 
 All notable changes to the Coaches Hive Setter distribution.
 
+## 1.4.0 - 2026-12-12
+
+- New teammate: **Developer** (`developer`, lesson 4.5, repository
+  `coaches-hive-developer`). Added to the roster in `SOUL.md`, the team tables in
+  `README.md` and `docs/chief-of-staff-handoff.md`, and the `hand to a teammate`
+  line of the report. The Setter now hands anything that needs building
+  or fixing (tools, forms, trackers, automations, integrations, website changes)
+  to the Developer.
+
 ## 1.3.0 - 2026-12-12
 
 - New teammate: **Marketing** (`marketing`, lesson 4.4, repository
