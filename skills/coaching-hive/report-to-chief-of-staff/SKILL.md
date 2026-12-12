@@ -26,7 +26,7 @@ it will hear about it from the coach. Either way it needs the same short report.
    - `blocked`: something outside the chat is missing. Name it and what unblocks it.
    - `needs-approval`: something would leave the building. Put the exact text above the report.
 4. `numbers`: only what you saw or the coach confirmed. Unknown is `missing`.
-5. `hand to a teammate`: if part of the task belongs to the Setter, VA, Sales or Executive Assistant,
+5. `hand to a teammate`: if part of the task belongs to the Setter, VA, Sales, Marketing or Executive Assistant,
    name them and write the one paragraph the Chief of Staff can paste into
    their card. Don't do their job and don't message them yourself.
 6. Deliver it:

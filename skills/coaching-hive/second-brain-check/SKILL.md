@@ -37,7 +37,7 @@ Every draft depends on it.
    page as you go (and update `index.md` and `log.md` if the vault has them),
    and the one-line key fact to memory.
 6. Never guess to fill a gap. "I don't know yet" is a valid answer: write
-   `TBD: ask coach` in the page so nobody invents it later.
+   `Not known yet: ask coach` in the page so nobody invents it later.
 
 ## Done when
 

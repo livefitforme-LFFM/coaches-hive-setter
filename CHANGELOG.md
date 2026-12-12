@@ -2,6 +2,14 @@
 
 All notable changes to the Coaches Hive Setter distribution.
 
+## 1.3.0 - 2026-12-12
+
+- New teammate: **Marketing** (`marketing`, lesson 4.4, repository
+  `coaches-hive-marketing`). Added to the roster in `SOUL.md`, the team tables in
+  `README.md` and `docs/chief-of-staff-handoff.md`, and the `hand to a teammate`
+  line of the report. The Setter now hands marketing copy, email
+  sequences, ads, content plans and funnel analysis to Marketing.
+
 ## 1.2.0 - 2026-12-05
 
 - Every employee now reports to the **Chief of Staff** (Module 2, lesson 2.3,
