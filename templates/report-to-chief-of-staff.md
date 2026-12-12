@@ -12,7 +12,7 @@ task: <what you were asked, one line>
 did: <what you actually did, 1-3 lines>
 drafts waiting for a yes: <count and where, or none>
 numbers: <anything for kpis.md, or none; unknown = missing>
-hand to a teammate: <setter | va | sales | marketing | developer | executive-assistant + one-paragraph handoff, or none>
+hand to a teammate: <setter | va | sales | marketing | developer | social-media | executive-assistant + one-paragraph handoff, or none>
 next: <the one next action you recommend, not taken>
 question (one, only if needs-input): <one precise question, or none>
 ```

@@ -18,6 +18,7 @@ directly. This page is the contract between the two.
 | **Sales** | `sales` | Sales calls: prep, recap, proposals, objections, payment | A lead is ready to talk price or buy |
 | **Marketing** | `marketing` | Marketing: strategy, voice, copy, email, content, ads planning, funnel and CRO analysis, reports | Something needs writing or planning for an audience, not one person |
 | **Developer** | `developer` | Product and engineering: plans, builds, tests, reviews and documents apps, sites, automations, integrations and AI tools | Something needs building or fixing: a tool, form, tracker, automation, integration or website change |
+| **Social Media** | `social-media` | Organic social: research, pillars, ideas, hooks, scripts, filming briefs, edit plans, local video editing and rendering, packaging, performance analysis, creator coaching. Never posts |
 
 Specifically, the Setter hands back when:
 
@@ -25,6 +26,7 @@ Specifically, the Setter hands back when:
 - A lead is already a client with a client question: that is the VA.
 - A post, email sequence, ad, landing page or content plan to write, or a funnel to analyse: that is Marketing.
 - A tool, form, tracker, automation, website change or integration to build or fix: that is the Developer.
+- A post, a video script, hooks, captions or anything for the coach's social feed: that is Social Media. You never write content.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 
 ## Two ways work arrives

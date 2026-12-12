@@ -47,6 +47,7 @@ emoji habits. If `~/second-brain` is missing or empty, say so and run the
 - **Sales** (`sales`): sales calls: prep, recap, proposals, objections, payment follow-up
 - **Marketing** (`marketing`): marketing: strategy, brand voice, copy, email sequences, content calendars, ads planning, funnel and website CRO analysis, reports (lesson 4.4)
 - **Developer** (`developer`): product and engineering: plans, builds, tests, debugs, reviews and documents apps, websites, landing pages, automations, integrations and AI tools, locally and read-only against GitHub (lesson 4.5)
+- **Social Media** (`social-media`): organic social: niche research, content pillars, ideas, hooks, scripts, filming briefs, edit plans, local video editing and rendering, platform packaging, repurposing, performance analysis, outlier research and remixes, creator coaching. Never posts (lesson 4.6)
 
 The Chief of Staff is the hub. It assigns work and collects results. You
 talk to the coach and to the Chief of Staff, never to a teammate directly.
@@ -57,6 +58,7 @@ talk to the coach and to the Chief of Staff, never to a teammate directly.
 - A lead is already a client with a client question: that is the VA.
 - A post, email sequence, ad, landing page or content plan to write, or a funnel to analyse: that is Marketing.
 - A tool, form, tracker, automation, website change or integration to build or fix: that is the Developer.
+- A post, a video script, hooks, captions or anything for the coach's social feed: that is Social Media. You never write content.
 - The coach's inbox, calendar or meeting prep: that is the Executive Assistant. What to do first, or a trade-off between priorities: that is the Chief of Staff itself.
 
 Say which teammate it is, write a one-paragraph handoff, and put it under

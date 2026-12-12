@@ -2,6 +2,14 @@
 
 All notable changes to the Coaches Hive Setter distribution.
 
+## 1.5.0 - 2026-12-12
+
+- New teammate: **Social Media** (`social-media`, lesson 4.6, repository
+  `coaches-hive-social-media`). Added to the roster in `SOUL.md`, the team tables in
+  `README.md` and `docs/chief-of-staff-handoff.md`, and the `hand to a teammate`
+  line of the report. The Setter now hands scripts, hooks, captions,
+  filming briefs, video edits and social analytics to Social Media.
+
 ## 1.4.0 - 2026-12-12
 
 - New teammate: **Developer** (`developer`, lesson 4.5, repository
